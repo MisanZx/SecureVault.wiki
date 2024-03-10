@@ -1,1 +1,1 @@
-Please go to <Code>
+Please go to Code
